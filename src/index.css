@@ -864,6 +864,153 @@ button {
   gap: 16px;
 }
 
+/* Custom Hover Tooltips (Draft / Pro) */
+.tooltip-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+.tooltip-popover {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 265px;
+  padding: 11px 13px;
+  border-radius: var(--radius-md);
+  background: var(--bg-ink);
+  color: #f6f4ef;
+  font-size: 0.77rem;
+  line-height: 1.48;
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s ease;
+  pointer-events: none;
+  z-index: 60;
+  text-align: left;
+}
+
+.tooltip-wrap:hover .tooltip-popover,
+.tooltip-wrap:focus-within .tooltip-popover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.tooltip-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  margin-bottom: 4px;
+  color: #ffffff;
+}
+
+.tooltip-price {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #f3b399;
+}
+
+.tooltip-desc {
+  color: #d7d2c8;
+  margin: 0;
+}
+
+/* Billing Tier Estimates Table */
+.tier-table-wrap {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #fbfaf7;
+}
+
+.tier-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+}
+
+.tier-table th,
+.tier-table td {
+  padding: 7px 9px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.tier-table th {
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-weight: 700;
+  font-size: 0.71rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.tier-table tr:last-child td {
+  border-bottom: none;
+}
+
+.tier-table td.mono-cell {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  white-space: nowrap;
+}
+
+.modal-card {
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-card .panel-body {
+  overflow-y: auto;
+}
+
+/* Best Practices Tips Card */
+.tips-card {
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background: #fbfaf7;
+  overflow: hidden;
+}
+
+.tips-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-teal);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.tips-summary::-webkit-details-marker {
+  display: none;
+}
+
+.tips-list {
+  margin: 0;
+  padding: 0 16px 13px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.78rem;
+  line-height: 1.48;
+  color: var(--text-secondary);
+}
+
+.tips-list strong {
+  color: var(--text-primary);
+}
+
 @media (max-width: 1020px) {
   .split-layout {
     grid-template-columns: 1fr;

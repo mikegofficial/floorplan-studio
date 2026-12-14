@@ -4,6 +4,7 @@ import {
   ChevronRight,
   FileUp,
   ImagePlus,
+  Lightbulb,
   Sparkles,
   Trash2,
   X,
@@ -583,6 +584,40 @@ export function FloorplanWorkspace({
             </div>
           </section>
         )}
+
+        <details className="tips-card" open>
+          <summary className="tips-summary">
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+              <Lightbulb size={15} />
+              Tips to Avoid Wasted Renders
+            </span>
+            <span className="mono" style={{ opacity: 0.7 }}>
+              Best Practices
+            </span>
+          </summary>
+          <ul className="tips-list">
+            <li>
+              <strong>Set Style Board first:</strong> Fill in your house-wide flooring, walls, and
+              cabinetry once before rendering rooms so you don&apos;t burn retries fixing finishes.
+            </li>
+            <li>
+              <strong>Start in Draft (~$0.04):</strong> Verify the camera angle, door/window
+              placement, and room width in Draft before switching to Pro (~$0.13) for finals.
+            </li>
+            <li>
+              <strong>Keep Context Crop tight:</strong> Adjust the crop slider so the full target
+              room and its walls/dimension labels are clearly legible without half the house.
+            </li>
+            <li>
+              <strong>Batch your pin edits:</strong> In Room Studio, drop 3–5 numbered pins into one
+              revision instead of generating a new image for each single tweak.
+            </li>
+            <li>
+              <strong>Lock approved details:</strong> Add finishes you love to{' '}
+              <em>Locked Room Elements</em> so future revisions don&apos;t accidentally drift them.
+            </li>
+          </ul>
+        </details>
       </aside>
     </div>
   )

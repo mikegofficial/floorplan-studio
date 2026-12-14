@@ -3,6 +3,7 @@ import {
   Columns2,
   Download,
   ImagePlus,
+  Lightbulb,
   Lock,
   MapPin,
   MoveHorizontal,
@@ -677,6 +678,38 @@ export function RoomStudio({
               </div>
             </div>
           </section>
+
+          <details className="tips-card">
+            <summary className="tips-summary">
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+                <Lightbulb size={15} />
+                Revision Tips (Save Renders)
+              </span>
+              <span className="mono" style={{ opacity: 0.7 }}>
+                Show
+              </span>
+            </summary>
+            <ul className="tips-list">
+              <li>
+                <strong>Combine changes:</strong> Drop all your pins (e.g. tile + vanity + lighting)
+                into one revision rather than running separate renders for each item.
+              </li>
+              <li>
+                <strong>Attach a swatch for exact finishes:</strong> Real product photos beat text
+                color names and cut down on retries.
+              </li>
+              <li>
+                <strong>Wrong room shape?</strong> Don&apos;t try to force a narrow room wider/shorter
+                with a pin edit — adjust the camera cone on the Floorplan tab and generate a fresh
+                base render instead.
+              </li>
+              <li>
+                <strong>Branch from the best version:</strong> Click an earlier version chip (e.g.{' '}
+                <span className="mono">v1</span>) before pinning if <span className="mono">v2</span>{' '}
+                drifted.
+              </li>
+            </ul>
+          </details>
         </aside>
       </div>
     </div>

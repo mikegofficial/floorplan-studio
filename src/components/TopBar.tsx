@@ -89,24 +89,49 @@ export function TopBar({
 
       <div className="topbar-actions">
         <div className="quality-toggle" role="group" aria-label="Render quality">
-          <button
-            id="quality-draft"
-            type="button"
-            className={`quality-btn ${quality === 'draft' ? 'active' : ''}`}
-            onClick={() => onQualityChange('draft')}
-            title="Faster, lower-cost image model for exploring layouts"
-          >
-            Draft
-          </button>
-          <button
-            id="quality-pro"
-            type="button"
-            className={`quality-btn ${quality === 'pro' ? 'active' : ''}`}
-            onClick={() => onQualityChange('pro')}
-            title="High-resolution architectural image model for finals"
-          >
-            Pro
-          </button>
+          <div className="tooltip-wrap">
+            <button
+              id="quality-draft"
+              type="button"
+              className={`quality-btn ${quality === 'draft' ? 'active' : ''}`}
+              onClick={() => onQualityChange('draft')}
+              aria-describedby="tooltip-draft"
+            >
+              Draft
+            </button>
+            <div id="tooltip-draft" role="tooltip" className="tooltip-popover">
+              <div className="tooltip-title">
+                <span>Draft Mode (Flash Image)</span>
+                <span className="tooltip-price">~$0.04 / img</span>
+              </div>
+              <p className="tooltip-desc">
+                <strong>Use first</strong> to test camera placement, check room proportions, and
+                explore early layouts quickly at ~3× lower cost.
+              </p>
+            </div>
+          </div>
+
+          <div className="tooltip-wrap">
+            <button
+              id="quality-pro"
+              type="button"
+              className={`quality-btn ${quality === 'pro' ? 'active' : ''}`}
+              onClick={() => onQualityChange('pro')}
+              aria-describedby="tooltip-pro"
+            >
+              Pro
+            </button>
+            <div id="tooltip-pro" role="tooltip" className="tooltip-popover">
+              <div className="tooltip-title">
+                <span>Pro Mode (3 Pro Image)</span>
+                <span className="tooltip-price">~$0.13 / img</span>
+              </div>
+              <p className="tooltip-desc">
+                <strong>Use for finals</strong> once your camera angle looks right — higher
+                resolution, sharper architectural geometry, and better material/swatch accuracy.
+              </p>
+            </div>
+          </div>
         </div>
 
         <button

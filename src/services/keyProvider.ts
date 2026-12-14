@@ -6,7 +6,7 @@ const MODELS_STORAGE = 'floorplan_studio_model_settings'
 export const DEFAULT_MODEL_SETTINGS: ModelSettings = {
   visionModel: 'gemini-2.5-flash',
   draftImageModel: 'gemini-2.5-flash-image',
-  proImageModel: 'gemini-3-pro-image-preview',
+  proImageModel: 'gemini-3-pro-image',
 }
 
 interface AiStudioBridge {

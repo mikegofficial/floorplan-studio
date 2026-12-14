@@ -141,9 +141,77 @@ export function KeyModal({
           <div className="banner banner-warn">
             <ShieldCheck size={16} style={{ flexShrink: 0, marginTop: 2 }} />
             <div>
-              <strong>Cost &amp; Billing Note:</strong> Gemini image generation models typically
-              require pay-as-you-go billing enabled on your AI Studio key (~$0.03–$0.13 per render).
-              Zero requests pass through any third-party server.
+              <strong>Cost &amp; Billing Note:</strong> Gemini image generation models require a
+              paid/billed API key in AI Studio (~$0.04 Draft · ~$0.13 Pro per render). Zero requests
+              pass through any third-party server.
+            </div>
+          </div>
+
+          <div className="tier-table-wrap">
+            <table className="tier-table">
+              <thead>
+                <tr>
+                  <th>Google Account / Plan</th>
+                  <th>Monthly API Credits</th>
+                  <th>Est. Draft (~$0.04)</th>
+                  <th>Est. Pro (~$0.13)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>Free</strong> ($0)
+                  </td>
+                  <td className="mono-cell">$0 (paid billing req.)</td>
+                  <td className="mono-cell">0 free (~125 / $5)</td>
+                  <td className="mono-cell">0 free (~37 / $5)</td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>AI Plus</strong> ($4.99/mo)
+                  </td>
+                  <td className="mono-cell">$0 (not eligible)</td>
+                  <td className="mono-cell">0 incl. (~125 / $5)</td>
+                  <td className="mono-cell">0 incl. (~37 / $5)</td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>AI Pro</strong> ($19.99/mo)
+                  </td>
+                  <td className="mono-cell">$10 / mo</td>
+                  <td className="mono-cell">~250 / mo</td>
+                  <td className="mono-cell">~74 / mo</td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>AI Ultra</strong> ($99–$199/mo)
+                  </td>
+                  <td className="mono-cell">$40 – $100 / mo</td>
+                  <td className="mono-cell">~1,000 – 2,500 / mo</td>
+                  <td className="mono-cell">~300 – 740 / mo</td>
+                </tr>
+              </tbody>
+            </table>
+            <div
+              style={{
+                padding: '7px 10px',
+                fontSize: '0.73rem',
+                color: 'var(--text-secondary)',
+                borderTop: '1px solid var(--border-hairline)',
+                background: '#f6f4ef',
+              }}
+            >
+              AI Pro &amp; Ultra primary subscribers can{' '}
+              <a
+                href="https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio"
+                target="_blank"
+                rel="noreferrer"
+                style={{ color: 'var(--accent-terracotta)', fontWeight: 600 }}
+              >
+                claim monthly API credits in AI Studio
+              </a>{' '}
+              (requires activating a $5 Prepay balance once; monthly credits spend first and roll
+              over for 12 months).
             </div>
           </div>
 
