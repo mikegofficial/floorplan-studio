@@ -924,30 +924,31 @@ button {
 .tier-table-wrap {
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-sm);
-  overflow: hidden;
+  overflow-x: auto;
   background: #fbfaf7;
 }
 
 .tier-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.75rem;
+  font-size: 0.74rem;
 }
 
 .tier-table th,
 .tier-table td {
-  padding: 7px 9px;
+  padding: 6px 8px;
   text-align: left;
   border-bottom: 1px solid var(--border-hairline);
+  vertical-align: middle;
 }
 
 .tier-table th {
   background: var(--bg-subtle);
   color: var(--text-secondary);
   font-weight: 700;
-  font-size: 0.71rem;
+  font-size: 0.69rem;
   text-transform: uppercase;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
 }
 
 .tier-table tr:last-child td {
@@ -956,11 +957,11 @@ button {
 
 .tier-table td.mono-cell {
   font-family: var(--font-mono);
-  font-size: 0.73rem;
-  white-space: nowrap;
+  font-size: 0.72rem;
 }
 
 .modal-card {
+  max-width: 620px;
   max-height: 92vh;
   display: flex;
   flex-direction: column;

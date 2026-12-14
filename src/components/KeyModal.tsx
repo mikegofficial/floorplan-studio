@@ -151,10 +151,10 @@ export function KeyModal({
             <table className="tier-table">
               <thead>
                 <tr>
-                  <th>Google Account / Plan</th>
-                  <th>Monthly API Credits</th>
-                  <th>Est. Draft (~$0.04)</th>
-                  <th>Est. Pro (~$0.13)</th>
+                  <th>Plan</th>
+                  <th>API Credits</th>
+                  <th>Draft (~$0.04)</th>
+                  <th>Pro (~$0.13)</th>
                 </tr>
               </thead>
               <tbody>
@@ -162,33 +162,33 @@ export function KeyModal({
                   <td>
                     <strong>Free</strong> ($0)
                   </td>
-                  <td className="mono-cell">$0 (paid billing req.)</td>
-                  <td className="mono-cell">0 free (~125 / $5)</td>
-                  <td className="mono-cell">0 free (~37 / $5)</td>
+                  <td className="mono-cell">$0*</td>
+                  <td className="mono-cell">0 free (~125/$5)</td>
+                  <td className="mono-cell">0 free (~37/$5)</td>
                 </tr>
                 <tr>
                   <td>
-                    <strong>AI Plus</strong> ($4.99/mo)
+                    <strong>AI Plus</strong> ($4.99)
                   </td>
-                  <td className="mono-cell">$0 (not eligible)</td>
-                  <td className="mono-cell">0 incl. (~125 / $5)</td>
-                  <td className="mono-cell">0 incl. (~37 / $5)</td>
+                  <td className="mono-cell">$0*</td>
+                  <td className="mono-cell">0 incl. (~125/$5)</td>
+                  <td className="mono-cell">0 incl. (~37/$5)</td>
                 </tr>
                 <tr>
                   <td>
-                    <strong>AI Pro</strong> ($19.99/mo)
+                    <strong>AI Pro</strong> ($19.99)
                   </td>
-                  <td className="mono-cell">$10 / mo</td>
-                  <td className="mono-cell">~250 / mo</td>
-                  <td className="mono-cell">~74 / mo</td>
+                  <td className="mono-cell">$10/mo</td>
+                  <td className="mono-cell">~250/mo</td>
+                  <td className="mono-cell">~74/mo</td>
                 </tr>
                 <tr>
                   <td>
-                    <strong>AI Ultra</strong> ($99–$199/mo)
+                    <strong>AI Ultra</strong> ($99–199)
                   </td>
-                  <td className="mono-cell">$40 – $100 / mo</td>
-                  <td className="mono-cell">~1,000 – 2,500 / mo</td>
-                  <td className="mono-cell">~300 – 740 / mo</td>
+                  <td className="mono-cell">$40–100/mo</td>
+                  <td className="mono-cell">~1k–2.5k/mo</td>
+                  <td className="mono-cell">~300–740/mo</td>
                 </tr>
               </tbody>
             </table>
@@ -201,7 +201,8 @@ export function KeyModal({
                 background: '#f6f4ef',
               }}
             >
-              AI Pro &amp; Ultra primary subscribers can{' '}
+              *Free &amp; AI Plus require pay-as-you-go billing ($5 min Prepay). AI Pro &amp; Ultra
+              primary subscribers can{' '}
               <a
                 href="https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio"
                 target="_blank"
@@ -210,8 +211,7 @@ export function KeyModal({
               >
                 claim monthly API credits in AI Studio
               </a>{' '}
-              (requires activating a $5 Prepay balance once; monthly credits spend first and roll
-              over for 12 months).
+              (credits spend first and roll over 12 months).
             </div>
           </div>
 
